@@ -64,6 +64,7 @@ body {
             color: #000000;
         }
     </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
